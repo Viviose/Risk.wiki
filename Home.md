@@ -6,4 +6,4 @@ The first section, Project Information, details the background of the project fo
 
 The second section, Gameplay, details the rules and mechanics of the game as has been created here and what the various elements of the HUD are used for during play. This will be especially useful for anyone that wants to play while the UI is being optimized.  
 
-The third section, [Programming Reference](https://github.com/Viviose/Risk/wiki/Programming-Reference-Home), details the programming logic used in the program. This reference will be extremely useful for anyone that wants to contribute to the project.
+The third section, **[Programming Reference](https://github.com/Viviose/Risk/wiki/Programming-Reference-Home)**, details the programming logic used in the program. This reference will be extremely useful for anyone that wants to contribute to the project.
