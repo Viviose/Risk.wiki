@@ -14,3 +14,6 @@ This details how the function is implemented and structured, and what its purpos
 
 #### Example Implementation ####
 This details how the function is implemented and where.
+
+***
+
