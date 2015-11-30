@@ -13,7 +13,7 @@ The system struct holds information valuable to the program as a whole. The mode
 | **dicelist** | *List[[Die](https://github.com/Viviose/Risk/wiki/Structs/_edit#die)]* | Contains a list of die for the attack phase | *List*[ 5 random *[Die](https://github.com/Viviose/Risk/wiki/Structs/_edit#die)*: 2 `defend` and 3 `attack`*]|
 | **territory-selected** | *String* | A string that is the same name as the territory it hovers over. It is set "null" if not over an accepted territory | `"null"`|
 | **territory-list** | *List[[Territory](https://github.com/Viviose/Risk/wiki/Structs/_edit#territory)]* | A list of accepted territories in the game | [`INITIAL-TERRITORY-LIST`](https://github.com/Viviose/Risk/blob/master/src/sys-lists.rkt#L77) |
-| **debug** | *String* | Just a testing value for devs. Use it for whathaveyou | `LMAOBOX` |
+| **debug** | *String* | Just a testing value for devs. Use it for whathaveyou | `"LMAOBOX"` |
 |  **x** | *Number* | The x value for the mouse, should be constantly updated | `0` |
 |  **y** | *Number* | The y value for the mouse, should be constantly updated | `0` |
 | **card-list** | *List[[Card](https://github.com/Viviose/Risk/wiki/Structs/_edit#card)]* | Contains a list of cards and keeps reference of changes to the cards | [`INITIAL-CARD-LIST`](https://github.com/Viviose/Risk/blob/master/src/sys-lists.rkt#L27) |
