@@ -1,0 +1,21 @@
+Within the Risk project, there are several racket structs that help to keep data organized. They are listed here:
+
+** System
+The system struct holds information valuable to the program as a whole. The model of the big-bang animation is a system struct, so it is prevalent throughout each aspect of the program. 
+
+| *Component* | *Type* | *Description* | *Default Value* |
+| *player-turn* | /Number/ | A number 0-5 that describes which player has the turn (0 for Player 1, etc.) |
+| *turn-stage* | /String/ | A string describing what part of the turn the games is on ("recruit", "attack", etc.) See list of turns here |
+| *screen* | /String/ | A string describing what screen render <LINK TO RENDER> should show |
+| *dicelist* | /List[Dice]/ | Contains a list of die for the attack phase |
+| *territory-selected* | /String/ | A string that is the same name as the territory it hovers over. It is set "null" if not over an accepted territory |
+| *territory-list* | /List[Territory]/ | A list of accepted territories in the game |
+| *debug* | /String/ | Just a testing value for devs. Use it for whathaveyou |
+|  *x* | /Number/ | The x value for the mouse, should be constantly updated |
+|  *y* | /Number/ | The y value for the mouse, should be constantly updated |
+| *card-list* | /List[Card]/ | Contains a list of cards and keeps reference of changes to the cards |
+| *cardsets-redeemed* | /Number/ | A number of cardsets that have been turned in on a turn |
+| *territory-attacking* | /String/ | A string representing the name of the belligerent territory in an attack |
+| *territory-attacked* | /String/ | A string representing the name of the victim territory in an attack |
+| *armies-attacking* | / /| |
+| *slider-store* | /Slider/ | Holds a slider struct that keeps track of the slider's image and army values. |
